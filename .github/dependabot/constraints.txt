@@ -13,7 +13,7 @@ pyFAI==2026.3.0
 pyparsing==3.3.2
 pytest<9.1.0
 pytest-cov<=7.1.0
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 six==1.17.0
 testpath==0.6.0
 xarray<2026.5.0
